@@ -10,7 +10,7 @@
 }
 
 #preview-content {
-  max-width: 760px;
+  max-width: clamp(760px, 72%, 1100px);
   margin: 0 auto;
   font-family: var(--font-ui);
   font-size: 16px;
